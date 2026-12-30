@@ -182,3 +182,9 @@ Invalid input returns `422`, and a RAG service failure returns `502`.
 - Answers are restricted to the course outline PDF. If the retrieved context does not contain the answer, the model states that the outline does not provide enough information.
 - `data/vector_store/` is generated data and is ignored by Git; run ingestion after a fresh clone to create the index.
 - `.env` contains API keys and is ignored by Git. Do not commit it.
+
+## Author
+
+**Muhammad Umar** · *Founder, DevSpark*
+
+Building practical AI and Generative AI applications.
